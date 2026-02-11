@@ -1,0 +1,62 @@
+{
+  "project": "mhouge.dk clone — Vanilla JS + HTML + CSS",
+  "tasks": [
+    { "id": 1,  "phase": "setup",    "task": "Create project directory structure",                        "done": true  },
+    { "id": 2,  "phase": "setup",    "task": "Create index.html with HTML5 boilerplate and meta tags",    "done": true  },
+    { "id": 3,  "phase": "setup",    "task": "Create style.css with CSS reset and box-sizing",            "done": true  },
+    { "id": 4,  "phase": "setup",    "task": "Create script.js entry file",                               "done": true  },
+    { "id": 5,  "phase": "setup",    "task": "Define CSS custom properties for colors, fonts, spacing",   "done": true  },
+
+    { "id": 6,  "phase": "nav",      "task": "Add nav HTML structure with logo link",                     "done": true  },
+    { "id": 7,  "phase": "nav",      "task": "Style nav as fixed/sticky top bar",                         "done": true  },
+    { "id": 8,  "phase": "nav",      "task": "Style nav logo typography (Inter 600)",                     "done": true  },
+    { "id": 9,  "phase": "nav",      "task": "Add nav background blur/transparency on scroll",            "done": true  },
+    { "id": 10, "phase": "nav",      "task": "Add nav responsive behavior for mobile",                    "done": true  },
+
+    { "id": 11, "phase": "hero",     "task": "Add hero section HTML wrapper",                             "done": true  },
+    { "id": 12, "phase": "hero",     "task": "Add hero heading — Hi, I'm Mads",                           "done": true  },
+    { "id": 13, "phase": "hero",     "task": "Add hero intro paragraph with bio text",                    "done": true  },
+    { "id": 14, "phase": "hero",     "task": "Style hero section layout and vertical spacing",            "done": true  },
+    { "id": 15, "phase": "hero",     "task": "Style hero heading — large bold Inter",                     "done": true  },
+    { "id": 16, "phase": "hero",     "task": "Style hero paragraph — muted body text",                    "done": true  },
+    { "id": 17, "phase": "hero",     "task": "Add and style hero profile image",                          "done": true  },
+
+    { "id": 18, "phase": "work",     "task": "Add work section HTML structure",                           "done": true  },
+    { "id": 19, "phase": "work",     "task": "Add work description paragraph with cavea.io link",         "done": true  },
+    { "id": 20, "phase": "work",     "task": "Add work accomplishments bullet list",                      "done": true  },
+    { "id": 21, "phase": "work",     "task": "Style work section layout and spacing",                     "done": true  },
+    { "id": 22, "phase": "work",     "task": "Style inline links with underline/color accent",            "done": true  },
+    { "id": 23, "phase": "work",     "task": "Add hover transitions on work links",                       "done": true  },
+
+    { "id": 24, "phase": "projects", "task": "Add projects section HTML wrapper and heading",              "done": true  },
+    { "id": 25, "phase": "projects", "task": "Add project card HTML for mdsf",                            "done": true  },
+    { "id": 26, "phase": "projects", "task": "Add project card HTML for hitt",                            "done": true  },
+    { "id": 27, "phase": "projects", "task": "Add project card HTML for json2struct",                     "done": true  },
+    { "id": 28, "phase": "projects", "task": "Add project card HTML for kdlfmt",                          "done": true  },
+    { "id": 29, "phase": "projects", "task": "Add project card HTML for blame-me.nvim",                   "done": true  },
+    { "id": 30, "phase": "projects", "task": "Add project card HTML for twitch-highlight-finder",          "done": true  },
+    { "id": 31, "phase": "projects", "task": "Style projects grid layout (responsive 2-col)",             "done": true  },
+    { "id": 32, "phase": "projects", "task": "Style individual project card (border, padding, radius)",   "done": true  },
+    { "id": 33, "phase": "projects", "task": "Add and style technology tag badges",                       "done": true  },
+    { "id": 34, "phase": "projects", "task": "Style project card title and description text",             "done": true  },
+    { "id": 35, "phase": "projects", "task": "Add project card hover elevation/shadow effect",            "done": true  },
+    { "id": 36, "phase": "projects", "task": "Add smooth card transition animations",                     "done": true  },
+
+    { "id": 37, "phase": "thoughts", "task": "Add thoughts section HTML wrapper and heading",             "done": true  },
+    { "id": 38, "phase": "thoughts", "task": "Add blog article link items (3 articles)",                  "done": true  },
+    { "id": 39, "phase": "thoughts", "task": "Style thoughts list layout",                                "done": true  },
+    { "id": 40, "phase": "thoughts", "task": "Style blog link hover effects with transitions",            "done": true  },
+
+    { "id": 41, "phase": "contact",  "task": "Add contact section HTML wrapper and heading",              "done": true  },
+    { "id": 42, "phase": "contact",  "task": "Add contact description and email link",                    "done": true  },
+    { "id": 43, "phase": "contact",  "task": "Add location text — Odense, Danmark",                       "done": true  },
+    { "id": 44, "phase": "contact",  "task": "Add GitHub and LinkedIn SVG icon links",                    "done": true  },
+    { "id": 45, "phase": "contact",  "task": "Style footer/contact layout and spacing",                   "done": true  },
+    { "id": 46, "phase": "contact",  "task": "Style social icon links with hover effects",                "done": true  },
+
+    { "id": 47, "phase": "polish",   "task": "Add responsive breakpoints for tablet (768px)",             "done": true  },
+    { "id": 48, "phase": "polish",   "task": "Add responsive breakpoints for mobile (480px)",             "done": true  },
+    { "id": 49, "phase": "polish",   "task": "Add smooth scroll behavior and section fade-in animation",  "done": true  },
+    { "id": 50, "phase": "polish",   "task": "Final cleanup — validate HTML, test all links, polish",     "done": true  }
+  ]
+}
